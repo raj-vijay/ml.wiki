@@ -29,3 +29,6 @@ In unsupervised learning, the algorithm is not supplied with any labeled data se
 
 ## Semi-supervised Learning
 The semi-supervised algorithms are machine learning algorithms that combine principles from supervised and unsupervised machine learning techniques. These algorithms utilize both labeled and unlabelled data sets for training. Usually, small amounts of labeled data are used along with a large amount of unlabelled data.
+
+## Reinforcement Learning
+The reinforcement learning systems make use of agents that are capable of observing the environment. The agent selects and performs actions in an environment, and gets rewarded in return. The agent is expected to learn by itself from the interactions that it has with its environment. The learning objective is to determine what is the best possible strategy, called a policy, to get the most rewards over time. A policy defines what action the agent should choose when it is in a given situation.
