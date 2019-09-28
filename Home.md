@@ -17,12 +17,15 @@ Machine learning algorithms can be divided into four main categories:
 * Semi-Supervised Learning Algorithms
 * Reinforcement Learning Algorithms
 
-## Supervised Learning Algorithms
+## Supervised Learning
 Supervised learning algorithms are machine learning algorithms that use labeled training data to learn. Thus, the training data set fed to the algorithm should include the desired solutions, called labels. Supervised learning can be subdivided further into either classification or regression algorithms.
 
 The objective is of classification algorithms is to correctly predict the category of new objects or cases based on specific attributes they have. This decision is made using previously available data sets. A spam filter is a good example of a classification algorithm, which flags emails into spams and hams.
 
 On the other hand, regression algorithms predict a numerical value than a category value. For instance, predict the chemical composition of a new drug based on chemical analysis of data.  
 
-## Unsupervised Learning Algorithms
-In unsupervised learning, the algorithm is not supplied with any labeled data sets and the algorithm is expected to learn based on the patterns from the dataset. The unsupervised learning algorithms aims to identify similarities between the elements of data to determine whether they can be characterized as forming a group. Clustering algorithms are examples of machine learning algorithms.
+## Unsupervised Learning
+In unsupervised learning, the algorithm is not supplied with any labeled data sets and the algorithm is expected to learn based on the patterns from the dataset. The unsupervised learning algorithms aim to identify similarities between the elements of data to determine whether they can be characterized as forming a group. Clustering algorithms are examples of machine learning algorithms.
+
+## Semi-supervised Learning
+The semi-supervised algorithms are machine learning algorithms that combine principles from supervised and unsupervised machine learning techniques. These algorithms utilize both labeled and unlabelled data sets for training. Usually, small amounts of labeled data are used along with a large amount of unlabelled data.
